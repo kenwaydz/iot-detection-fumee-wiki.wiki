@@ -7,7 +7,7 @@
 | :--- | :--- |
 | **Identifiant** | `MOD-01` |
 | **Responsable** | karim |
-| **Version** | `v1.1` |
+| **Version** | `v1.2` |
 | **Statut** | 🟢 Validé |
 | **Dépendances** | Alimente Module 2 : Communication IoT|Module-2-Communication-IoT |
 
