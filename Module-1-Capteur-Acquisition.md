@@ -6,7 +6,7 @@
 | Champ | Valeur |
 | :--- | :--- |
 | **Identifiant** | `MOD-01` |
-| **Responsable** | @[Membre2] |
+| **Responsable** | Benachenhou Abdelkarim |
 | **Version** | `v1.1` |
 | **Statut** | 🟢 Validé |
 | **Dépendances** | Alimente [[Module 2 : Communication IoT|Module-2-Communication-IoT]] |
