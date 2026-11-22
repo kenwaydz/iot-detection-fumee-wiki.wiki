@@ -13,8 +13,8 @@ L'onglet **Revisions** de GitHub Wiki a permis de suivre précisément l'évolut
 
 | Page analysée | Révisions | Contributeurs | Évolution majeure identifiée via *Compare Revisions* |
 | :--- | :--- | :--- | :--- |
-| [[Home]] | 3 | Belkhir Mohamed, Benachenhou Abdelkarim | Ajout de l'Infobox, du schéma Mermaid et mise à jour de l'équipe |
-| [[Module-1-Capteur-Acquisition]] | 3 | Benachenhou Abdelkarim, Mohamed | Ajout du pont diviseur 5V/3,3V et précision du seuil à 300 ppm suite à la revue |
+| [[Home]] | 3 | Belkhir Mohamed, karim | Ajout de l'Infobox, du schéma Mermaid et mise à jour de l'équipe |
+| [[Module-1-Capteur-Acquisition]] | 3 | karim, Mohamed | Ajout du pont diviseur 5V/3,3V et précision du seuil à 300 ppm suite à la revue |
 | [[Module-2-Communication-IoT]] | 2 | @[Membre3], Mohamed | Passage du topic d'alerte en `QoS 1` et ajout du diagramme de séquence |
 | [[Tests-et-Validations]] | 2 | @[Membre4], @[Membre3] | Complétion des résultats mesurés (`TC-01` à `TC-04`) |
 
