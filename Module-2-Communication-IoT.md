@@ -6,7 +6,7 @@
 | Champ | Valeur |
 | :--- | :--- |
 | **Identifiant** | `MOD-02` |
-| **Responsable** | @[Membre3] |
+| **Responsable** | @[Aissa] |
 | **Version** | `v1.0` |
 | **Statut** | 🟢 Validé |
 | **Dépendances** | Reçoit de [[Module 1|Module-1-Capteur-Acquisition]] · Alimente [[Module 3|Module-3-Interface-Utilisateur]] |
