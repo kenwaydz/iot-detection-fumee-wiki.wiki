@@ -9,7 +9,7 @@
 | **Responsable** | Benachenhou Abdelkarim |
 | **Version** | `v1.1` |
 | **Statut** | 🟢 Validé |
-| **Dépendances** | Alimente [[Module 2 : Communication IoT|Module-2-Communication-IoT]] |
+| **Dépendances** | Alimente Module 2 : Communication IoT|Module-2-Communication-IoT |
 
 ## 2. Rôle et périmètre
 Ce module assure l'acquisition continue de la concentration de fumée et de gaz inflammables dans la pièce via un capteur **MQ-2** relié à un microcontrôleur **ESP32**. Il filtre le signal brut, évalue le franchissement du seuil critique et active l'alarme locale (buzzer + LED).
