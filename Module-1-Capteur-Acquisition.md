@@ -16,7 +16,7 @@ Ce module assure l'acquisition continue de la concentration de fumée et de gaz 
 
 ## 3. Spécifications techniques
 * **Composants :** ESP32 DevKit v1, capteur MQ-2 (sortie analogique `AO`), LED rouge + résistance 220 Ω, buzzer piézoélectrique 5V.
-* * **Entrées :** Tension analogique sur la broche `GPIO34` via un pont diviseur 5V vers 3,3V (résistances 1 kΩ / 2 kΩ pour protéger l'ADC 12 bits, plage `0` à `4095`).
+* **Entrées :** Tension analogique sur la broche `GPIO34` via un pont diviseur 5V vers 3,3V (résistances 1 kΩ / 2 kΩ pour protéger l'ADC 12 bits, plage `0` à `4095`).
 * **Traitements :**
   * Préchauffage du capteur (20 à 30 secondes au démarrage).
   * Échantillonnage toutes les **2 secondes** avec moyenne glissante sur 5 lectures pour éviter les faux positifs.
