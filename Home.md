@@ -46,9 +46,9 @@ flowchart LR
 | Membre | Rôle | Pages assignées |
 | :--- | :--- | :--- |
 | **Mohamed** | Chef de projet / Intégration | [[Accueil|Home]], [[Template-Module]], [[Carte-de-Navigation]], Validation |
-| **[mohamed]** | Responsable Matériel | [[Module 1 : Capteur|Module-1-Capteur-Acquisition]], Schémas électriques |
-| **[benachenhou]** | Responsable Réseau IoT | [[Module 2 : Communication IoT|Module-2-Communication-IoT]], Code source |
-| **[Membre aissa]** | Responsable Interface & QA | [[Module 3 : Interface|Module-3-Interface-Utilisateur]], [[Tests-et-Validations]] |
+| **mohamed** | Responsable Matériel | [[Module 1 : Capteur|Module-1-Capteur-Acquisition]], Schémas électriques |
+| **benachenhou** | Responsable Réseau IoT | [[Module 2 : Communication IoT|Module-2-Communication-IoT]], Code source |
+| **aissa** | Responsable Interface & QA | [[Module 3 : Interface|Module-3-Interface-Utilisateur]], [[Tests-et-Validations]] |
 
 ## Accès rapide aux pages
 * **Modules techniques :** [[Module 1|Module-1-Capteur-Acquisition]] · [[Module 2|Module-2-Communication-IoT]] · [[Module 3|Module-3-Interface-Utilisateur]] · [[Catégorie Modules|Categorie-Modules]]
